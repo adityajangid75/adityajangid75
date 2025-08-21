@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey 👋, I'm Aditya Jangid  
 
-<!--
-**adityajangid75/adityajangid75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 A 19-year-old aspiring **Web Developer** from India.  
+🚀 Passionate about building **modern, responsive, and user-friendly websites**.  
+🌱 Currently learning **React.js & Node.js**.  
+✨ I enjoy turning ideas into reality through code.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ My Tech Stack  
+- **Frontend:** HTML, CSS, JavaScript, React.js (learning)  
+- **Backend:** PHP, MySQL, Node.js (learning)  
+- **Tools:** Git, SPCK Editor, VS Code  
+
+---
+
+## 📊 GitHub Stats  
+![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=adityajangid75&show_icons=true&theme=tokyonight)  
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adityajangid75&layout=compact&theme=tokyonight)  
+
+---
+
+## 🌍 Connect With Me  
+- [LinkedIn](https://www.linkedin.com/in/aditya-jangid-135b65278)  
+- [Instagram](https://instagram.com/adityajangid_75)  
+
+---
+
+⭐️ From [Aditya Jangid](https://github.com/adityajangid75)
